@@ -19,7 +19,7 @@ Most of it lives in private repos at work: the fleet code, the agent runtime, th
 
 | Project | What it does |
 |---|---|
-| [**agent-video-toolkit**](https://github.com/digitalsamba/agent-video-toolkit) ![stars](https://img.shields.io/github/stars/digitalsamba/agent-video-toolkit?style=flat-square) | Tell your coding agent what video you want: it writes the script and generates the voiceover, music and visuals, then renders the MP4 on open-source models that cost cents. |
+| [**agent-video-toolkit**](https://github.com/digitalsamba/agent-video-toolkit) ![stars](https://img.shields.io/github/stars/digitalsamba/agent-video-toolkit?style=flat-square) | A side project: tell your coding agent what video you want: it writes the script and generates the voiceover, music and visuals, then renders the MP4 on open-source models that cost cents. |
 | [**embedded-api-mcp-server**](https://github.com/digitalsamba/embedded-api-mcp-server) | Hosted MCP server (167 tools, OAuth sign-in) that lets AI assistants create rooms, manage recordings and run live sessions on a real-time video API. |
 | [**digital-samba-skill**](https://github.com/digitalsamba/digital-samba-skill) | Agent Skill that teaches coding agents to build video-call integrations correctly (API, SDK, JWT patterns). |
 | [**ralph-builder**](https://github.com/digitalsamba/ralph-builder) | Autonomous Claude Code loops: an interview turns your project into a PRD of atomic tasks, then a loop runs Claude with fresh context each round, verifying each task, until it's done. |
