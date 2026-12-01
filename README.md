@@ -29,6 +29,6 @@ Real-time: `WebRTC` · `Janus` · `TURN` · `Remotion`
 
 **Elsewhere**
 
-[LinkedIn](https://www.linkedin.com/in/conal-mullan/) · [X @conalmullan](https://x.com/conalmullan)
+[LinkedIn](https://www.linkedin.com/in/conal-mullan/)
 
 <sub>Views here are my own. Liverpool fan, for my sins. ⚽</sub>
