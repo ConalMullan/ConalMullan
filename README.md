@@ -2,7 +2,7 @@
 
 I run production infrastructure with AI agents, and I build the guardrails that make that safe.
 
-I'm Head of Operations & Support at [Digital Samba](https://www.digitalsamba.com), a GDPR-first WebRTC video platform, working remotely from Donegal, Ireland 🇮🇪. I've spent 25 years keeping servers alive, from Intel's EMEA estate to the real-time video fleet I look after now, on bare metal and four providers. These days most of that work goes through Claude Code.
+I'm Head of Operations at [Digital Samba](https://www.digitalsamba.com), a GDPR-first WebRTC video platform, working remotely from Donegal, Ireland 🇮🇪. I've spent 25 years keeping servers alive, from Intel's EMEA estate to the real-time video fleet I look after now, on bare metal and four providers. These days most of that work goes through Claude Code.
 
 **What I work on**
 
