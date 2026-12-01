@@ -26,9 +26,9 @@ Most of it lives in private repos at work: the fleet code, the agent runtime, th
 
 **Stack I reach for**
 
-Infra: `OpenTofu` · `Ansible` · `SOPS/age` · `Docker` · `Prometheus` · `Grafana` · `WireGuard/Headscale` · `ZFS` · `Linux` on bare metal, AWS, Scaleway and Exoscale<br>
-AI: `Claude Code` · `MCP` · `Python` · `TypeScript/Node` · `Modal`<br>
-Real-time: `WebRTC` · `Janus` · `TURN` · `Remotion`
+- **Infra:** OpenTofu, Ansible, SOPS/age, Docker, Prometheus, Grafana, WireGuard/Headscale, ZFS. Linux on bare metal, AWS, Scaleway and Exoscale.
+- **AI:** Claude Code, MCP, Python, TypeScript/Node, Modal
+- **Real-time:** WebRTC, Janus, TURN, Remotion
 
 **Elsewhere**
 
